@@ -132,11 +132,11 @@ python src/prepare_data.py --raw-dir data/raw --out-csv data/dataset.csv
 ## 📈 Model Improvements
 
 ### Baseline vs Improved Performance
-| Metric | Baseline | Improved | Improvement |
+| Metric    | Baseline | Improved | Improvement |
 |-----------|----------|----------|-------------|
-| Accuracy | 66.4% | **72.3%** | **+5.9%** |
-| F1-Score | 64.6% | **71.0%** | **+6.4%** |
-| Features | 10K TF-IDF | **20K TF-IDF + Linguistic** | **+100%** |
+| Accuracy  | 66.4% | **72.3%** | **+5.9%** |
+| F1-Score  | 64.6% | **71.0%** | **+6.4%** |
+| Features  | 10K TF-IDF | **20K TF-IDF + Linguistic** | **+100%** |
 
 ### Key Enhancements
 1. **Feature Engineering**: Added 17 linguistic features including sentiment analysis
